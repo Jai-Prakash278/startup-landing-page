@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Startup Landing Page</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Section 1: Sticky Navbar -->
+    <nav class="navbar">
+      <a href="#" class="logo">Start<span>up</span></a>
+
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#intro">About Us</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+        <li><a href="#login">Login</a></li>
+      </ul>
+    </nav>
+
+    <!-- Section 2: Intro Section -->
+    <section class="intro-section" id="intro">
+      <div class="intro-content">
+        <h1>Startup Landing Page</h1>
+
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+          eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad
+          minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+          aliquip ex ea commodo consequat. Duis aute irure dolor in
+          reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+          pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
+          culpa qui officia deserunt mollit anim id est laborum.
+        </p>
+
+        <button type="button" class="login-btn" id="login">Login</button>
+      </div>
+
+      <div class="intro-image">
+        <img src="./jeff-bezos.jpg" alt="Jeff Bezos" />
+      </div>
+    </section>
+
+    <!-- Section 3: Contact Us -->
+    <section class="contact-section" id="contact">
+      <h2>Contact Us</h2>
+
+      <form class="contact-form">
+        <input
+          type="text"
+          name="name"
+          placeholder="Name"
+          aria-label="Name"
+          required
+        />
+
+        <input
+          type="email"
+          name="email"
+          placeholder="Email"
+          aria-label="Email"
+          required
+        />
+
+        <div class="input-row">
+          <input
+            type="tel"
+            name="mobile"
+            placeholder="Mobile Number"
+            aria-label="Mobile Number"
+            required
+          />
+
+          <input
+            type="text"
+            name="city"
+            placeholder="City"
+            aria-label="City"
+            required
+          />
+        </div>
+
+        <button type="submit" class="submit-btn">Submit Form</button>
+      </form>
+    </section>
+
+    <!-- Section 4: Table Section -->
+    <section class="table-section">
+      <table>
+        <thead>
+          <tr>
+            <th>SNO.</th>
+            <th>Startup Name</th>
+            <th>Startup Description</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>1.</td>
+            <td>WowIndia</td>
+            <td>A startup with WOW Ideas.</td>
+          </tr>
+
+          <tr>
+            <td>2.</td>
+            <td>Lorem Ipsum</td>
+            <td>Lorem Ipsum Text</td>
+          </tr>
+
+          <tr>
+            <td>3.</td>
+            <td>Lorem Ipsum</td>
+            <td>Lorem Ipsum Text</td>
+          </tr>
+
+          <tr>
+            <td>4.</td>
+            <td>Lorem Ipsum</td>
+            <td>Lorem Ipsum Text</td>
+          </tr>
+
+          <tr>
+            <td>5.</td>
+            <td>Lorem Ipsum</td>
+            <td>Lorem Ipsum Text</td>
+          </tr>
+
+          <tr>
+            <td>6.</td>
+            <td>Lorem Ipsum</td>
+            <td>Lorem Ipsum Text</td>
+          </tr>
+        </tbody>
+
+        <tfoot>
+          <tr>
+            <td>00.</td>
+            <td>Final Footer</td>
+            <td>Lorem Ipsum Text</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+  </body>
+</html>
